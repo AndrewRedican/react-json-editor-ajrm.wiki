@@ -10,10 +10,10 @@
 
 | Type | Color |
 | :--- |:-----:|
-| default            | ![#D4D4D4]() |
-| background         | ![#1E1E1E]() |
-| background_warning | ![#1E1E1E]() |
-| string             | ![#CE8453]() |
+| default            | ![#D4D4D4](https://i.imgur.com/t5bxZpE.png) |
+| background         | ![#1E1E1E](https://i.imgur.com/I7Jvh7n.png) |
+| background_warning | ![#1E1E1E](https://i.imgur.com/I7Jvh7n.png) |
+| string             | ![#CE8453](https://i.imgur.com/nMCTbe6.png) |
 | number             | ![#B5CE9F](https://i.imgur.com/iN4BTvd.png) |
 | colon              | ![#49B8F7](https://i.imgur.com/dihxGUV.png) |
 | keys               | ![#9CDCFE](https://i.imgur.com/9GLpE7k.png) |
