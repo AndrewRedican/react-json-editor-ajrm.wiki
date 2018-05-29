@@ -28,9 +28,9 @@
 | default            | ![#D4D4D4](https://i.imgur.com/t5bxZpE.png) |
 | background         | ![#E3E9EA1A]() |
 | background_warning | ![#F443361A]() |
-| string             | ![#FA7921]() |
-| number             | ![#70CE35]() |
-| colon              | ![#49B8F7]() |
-| keys               | ![#59A5D8]() |
+| string             | ![#FA7921](https://i.imgur.com/vESQ8oG.png) |
+| number             | ![#70CE35](https://i.imgur.com/N6m1oRT.png) |
+| colon              | ![#49B8F7](https://i.imgur.com/Z82AwzQ.png) |
+| keys               | ![#59A5D8](https://i.imgur.com/FLlLJ7m.png) |
 | keys_whiteSpace    | ![#835FB6](https://i.imgur.com/nG27dFM.png) |
 | primitive          | ![#386FA4](https://i.imgur.com/ktvZ5lM.png) |
