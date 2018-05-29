@@ -8,6 +8,18 @@
 
 ### dark_vscode_tribute
 
+| Type | Color |
+| :--- |:-----:|
+| default            | ![]() |
+| background         | ![]() |
+| background_warning | ![]() |
+| string             | ![]() |
+| number             | ![]() |
+| colon              | ![]() |
+| keys               | ![]() |
+| keys_whiteSpace    | ![]() |
+| primitive          | ![]() |
+
 ```
     default            : '#D4D4D4',
     background         : '#1E1E1E',
@@ -21,6 +33,18 @@
 ```
 
 ### light_mitsuketa_tribute
+
+| Type | Color |
+| :--- |:-----:|
+| default            | ![]() |
+| background         | ![]() |
+| background_warning | ![]() |
+| string             | ![]() |
+| number             | ![]() |
+| colon              | ![]() |
+| keys               | ![]() |
+| keys_whiteSpace    | ![]() |
+| primitive          | ![]() |
 
 ```
     default            : '#D4D4D4',
