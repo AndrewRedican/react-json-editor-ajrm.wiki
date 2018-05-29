@@ -26,8 +26,8 @@
 | Type | Color |
 | :--- |:-----:|
 | default            | ![#D4D4D4](https://i.imgur.com/t5bxZpE.png) |
-| background         | ![#E3E9EA1A]() |
-| background_warning | ![#F443361A]() |
+| background         | ![#FCFDFD](https://i.imgur.com/JjUdp9a.png) |
+| background_warning | ![#FEECEB](https://i.imgur.com/2uz2MXi.png) |
 | string             | ![#FA7921](https://i.imgur.com/vESQ8oG.png) |
 | number             | ![#70CE35](https://i.imgur.com/N6m1oRT.png) |
 | colon              | ![#49B8F7](https://i.imgur.com/Z82AwzQ.png) |
