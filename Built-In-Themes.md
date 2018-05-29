@@ -16,7 +16,7 @@
 | string             | ![#CE8453](https://i.imgur.com/nMCTbe6.png) |
 | number             | ![#B5CE9F](https://i.imgur.com/iN4BTvd.png) |
 | colon              | ![#49B8F7](https://i.imgur.com/dihxGUV.png) |
-| keys               | ![#9CDCFE](https://i.imgur.com/9GLpE7k.png) |
+| keys               | ![#9CDCFE](https://i.imgur.com/LVytkBn.png) |
 | keys_whiteSpace    | ![#AF74A5](https://i.imgur.com/XtjnHih.png) |
 | primitive          | ![#6392C6](https://i.imgur.com/OReddtN.png) |
 
