@@ -32,5 +32,5 @@
 | number             | ![#70CE35]() |
 | colon              | ![#49B8F7]() |
 | keys               | ![#59A5D8]() |
-| keys_whiteSpace    | ![#835FB6]() |
-| primitive          | ![#386FA4]() |
+| keys_whiteSpace    | ![#835FB6](https://i.imgur.com/nG27dFM.png) |
+| primitive          | ![#386FA4](https://i.imgur.com/ktvZ5lM.png) |
