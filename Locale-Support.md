@@ -1,1 +1,25 @@
-Hello World
+RJEA provides built-in support for several languages.
+
+### Usage
+
+To specify which language want, you must import from module, like so:
+
+```
+import locale from 'react-json-editor-ajrm/locale/en';
+```
+Then add to to the component's `locale` property, like so:
+
+```
+   <JSONInput
+      id     = 'some_unique_id'
+      locale = {locale}
+   />
+```
+
+### Languages
+
+| Name| Import |
+| ----- |-------------|
+| English | react-json-editor-ajrm/locale/`en` |
+| German  | react-json-editor-ajrm/locale/`de` |
+| Spanish | react-json-editor-ajrm/locale/`es` |
