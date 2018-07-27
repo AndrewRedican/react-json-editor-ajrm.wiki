@@ -5,7 +5,7 @@ RJEA provides built-in support for several languages.
 To specify which language want, you must import from module, like so:
 
 ```
-import locale from 'react-json-editor-ajrm/locale/en';
+import locale from 'react-json-editor-ajrm/dist/locale/en';
 ```
 Then add to to the component's `locale` property, like so:
 
@@ -20,6 +20,6 @@ Then add to to the component's `locale` property, like so:
 
 | Name| Import |
 | ----- |-------------|
-| English | react-json-editor-ajrm/locale/`en` |
-| German  | react-json-editor-ajrm/locale/`de` |
-| Spanish | react-json-editor-ajrm/locale/`es` |
+| English | react-json-editor-ajrm/dist/locale/`en` |
+| German  | react-json-editor-ajrm/dist/locale/`de` |
+| Spanish | react-json-editor-ajrm/dist/locale/`es` |
