@@ -23,3 +23,7 @@ Then add to to the component's `locale` property, like so:
 | English | react-json-editor-ajrm/dist/locale/`en` |
 | German  | react-json-editor-ajrm/dist/locale/`de` |
 | Spanish | react-json-editor-ajrm/dist/locale/`es` |
+
+### Contribute
+
+There are plans to add support for more languages. See this [issue](https://github.com/AndrewRedican/react-json-editor-ajrm/issues/30) for more information.
