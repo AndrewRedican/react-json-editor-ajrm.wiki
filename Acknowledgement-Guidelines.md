@@ -18,7 +18,7 @@ Open source projects should include the following mandatory items in order to su
  - Name
  - URL link to a site where more information can be learned about the contributor.  This URL may be determined by the contributor at the project's discretion.
  - Indication of the Contribution Category in text or icon image format using the defined Contribution Categories and/or Contribution Categories emoji images (see below).
- - A link to the Contribution Category in text or emoji format using the defined Contribution Categories and/or [Contribution Categories emoji](#emoji-key).
+ - A link to the Contribution Category in text or emoji format using the defined Contribution Categories and/or [Contribution Categories emoji](#emoji-keys).
  - The list of contributors can be spread across multiple lines (each technically being its own table) as needed.
  - The order of contributors is immaterial to the spec. Order them how you wish.
 #### 3. Projects should define contributors as those who contribute to a project in any of the Contribution Categories at any level of contribution.
