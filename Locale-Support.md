@@ -24,9 +24,10 @@ Then add to to the component's `locale` property, like so:
 
 | Name| Import |
 | ----- |-------------|
-| English | react-json-editor-ajrm/dist/locale/`en` |
-| German  | react-json-editor-ajrm/dist/locale/`de` |
-| Spanish | react-json-editor-ajrm/dist/locale/`es` |
+| English    | react-json-editor-ajrm/dist/locale/`en` |
+| German     | react-json-editor-ajrm/dist/locale/`de` |
+| Spanish    | react-json-editor-ajrm/dist/locale/`es` |
+| Portuguese | react-json-editor-ajrm/dist/locale/`pt` |
 
 ### Contribute
 
