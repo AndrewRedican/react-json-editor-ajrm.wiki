@@ -28,6 +28,7 @@ Then add to to the component's `locale` property, like so:
 | German     | react-json-editor-ajrm/dist/locale/`de` |
 | Spanish    | react-json-editor-ajrm/dist/locale/`es` |
 | Portuguese | react-json-editor-ajrm/dist/locale/`pt` |
+| Chinese (Simplified) | react-json-editor-ajrm/dist/locale/`zh-cn` |
 
 ### Contribute
 
