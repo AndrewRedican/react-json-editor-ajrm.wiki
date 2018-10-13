@@ -15,7 +15,6 @@ Then add to to the component's `locale` property, like so:
 
 ```
    <JSONInput
-      id     = 'some_unique_id'
       locale = {locale}
    />
 ```
@@ -28,6 +27,7 @@ Then add to to the component's `locale` property, like so:
 | German     | react-json-editor-ajrm/dist/locale/`de` |
 | Spanish    | react-json-editor-ajrm/dist/locale/`es` |
 | Hindi | react-json-editor-ajrm/dist/locale/`hin` |
+| Tamil | react-json-editor-ajrm/dist/locale/`ta` |
 | Indonesian | react-json-editor-ajrm/dist/locale/`id` |
 | Japanese | react-json-editor-ajrm/dist/locale/`jpn` |
 | Portuguese | react-json-editor-ajrm/dist/locale/`pt` |
